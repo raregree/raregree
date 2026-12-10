@@ -26,7 +26,6 @@
 
 ## ☁️ Cloud Engineer | Linux | Multicloud
 
-Engenheiro Cloud com mais de 10 anos de experiência em infraestrutura de TI, atuando em ambientes corporativos.
 
 ### Tecnologias
 
@@ -35,7 +34,7 @@ Engenheiro Cloud com mais de 10 anos de experiência em infraestrutura de TI, at
 - Microsoft Azure
 - Google Cloud Platform (GCP)
 - Linux
-- Kubernetes
+- Steampipe
 - Terraform
 
 ### Sobre mim
